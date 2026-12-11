@@ -1,6 +1,6 @@
 ---
 name: Bibek Dulal 
-image: images/groupmember/Bright.png
+image: images/groupmember/Bibek.png
 description: First Year PhD student
 role: phd
 links:
