@@ -2,6 +2,7 @@
 name: Tianyu Li
 image: images/self_cartoon.jpg
 role: pi
+description: Assistant Professor 
 affiliation: Louisiana Tech University
 aliases:
   - T. Li
