@@ -7,4 +7,7 @@ links:
   email: wmz001@latech.edu
 ---
 
-I am a happy scientist. Sometimes I am Lazy /o\
+<p style="font-size: 20px; font-weight: bold;">Education</p>
+
+
+<p>2013-2017: B. SC, Kwame Nkrumah University of Science and Technology, Ghana<p>
