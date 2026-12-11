@@ -1,7 +1,7 @@
 ---
 name: Wolalorm Zudor
 image: images/groupmember/Wolalorm.png
-description: PhD student
+description: Second year PhD student
 role: phd
 links:
   email: wmz001@latech.edu
