@@ -1,6 +1,6 @@
 ---
 name: Jayden Allridge
-image: images/groupmember/Jayden.png
+image: images/groupmember/Jaden.png
 description: Undergraduate researcher
 role: Undergraduate
 
