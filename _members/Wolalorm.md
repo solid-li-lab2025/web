@@ -1,6 +1,6 @@
 ---
 name: Wolalorm Zudor
-image: images/groupmember/x.png
+image: images/groupmember/Wolalorm.png
 description: PhD student
 role: phd
 links:
