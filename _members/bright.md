@@ -1,7 +1,7 @@
 ---
 name: Bright Adido 
 image: images/groupmember/Bright.png
-description: PhD student
+description: First year PhD student
 role: phd
 links:
   email: bad001@latech.edu
