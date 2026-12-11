@@ -1,5 +1,79 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1002/adma.75377
+  title: "Synthesis of Bulk Superconducting LiNbO\n                    <sub>2</sub>\n\
+    \                    Crystals Through CaH\n                    <sub>2</sub>\n\
+    \                    Reduction"
+  authors:
+  - Ryan Paxson
+  - Stephanie J. Hong
+  - Bicky S. Moirangthem
+  - Parham Kabirifar
+  - Saya Takeuchi
+  - Tianyu Li
+  - "Chih\u2010Yu Lee"
+  - Haotong Liang
+  - Keenan Avers
+  - Kamal R. Joshi
+  - Amlan Datta
+  - Makariy A. Tanatar
+  - Shanta Saha
+  - Joseph A. Dura
+  - Peter Zavalij
+  - Johnpierre Paglione
+  - Ruslan Prozorov
+  - Alexander J. Grutter
+  - Efrain E. Rodriguez
+  - Ichiro Takeuchi
+  publisher: Advanced Materials
+  date: '2026-10-14'
+  link: https://doi.org/hcw5hd
+  orcid: 0000-0003-0142-7252
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1002/anie.1884534
+  title: "Monitoring the Microwave Synthesis of\n                    <i>d</i>\n  \
+    \                  <sup>0</sup>\n                    \u2010Free Disordered Rocksalt\
+    \ Cathodes Using In Situ Infrared Pyrometry"
+  authors:
+  - Erick A. Lawrence
+  - Matthew A. Wright
+  - Tianyu Li
+  - Euan N. Bassey
+  - Vijay Kumar
+  - Shiyu Yuan
+  - Yangying Zhu
+  - "Pierre\u2010Etienne Cabelguen"
+  - "Rapha\xEBle J. Cl\xE9ment"
+  publisher: Angewandte Chemie International Edition
+  date: '2026-08-05'
+  link: https://doi.org/hcw5hf
+  orcid: 0000-0003-0142-7252
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acsami.6c09846
+  title: 'Degradation Mechanisms of Fluorinated Disordered Rocksalt Cathodes: Effects
+    of Electrolyte Chemistry and Discharge Voltage'
+  authors:
+  - Ridwan A. Ahmed
+  - Gi-Hyeok Lee
+  - Eitan Hershkovitz
+  - Tianyu Li
+  - Yanbao Fu
+  - Isiksu Buyuker
+  - Mateusz Zuba
+  - Ozgenur Kahvecioglu
+  - Vincent S. Battaglia
+  - "Rapha\xEBle J. Cl\xE9ment"
+  - Wanli Yang
+  - Chongmin Wang
+  - Wu Xu
+  publisher: ACS Applied Materials &amp; Interfaces
+  date: '2026-08-24'
+  link: https://doi.org/hcw5hg
+  orcid: 0000-0003-0142-7252
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1021/acs.chemmater.5c03072
   title: "Structural Propensities in Cs\n                    <sub>2</sub>\n      \
     \              MBiX\n                    <sub>6</sub>\n                    (M\
@@ -134,8 +208,12 @@
   file: sources.yaml
   image: https://pubs.acs.org/cms/10.1021/jacs.5c06578/asset/images/large/ja5c06578_0012.jpeg
 - id: doi:10.1021/acsaem.5c01005
-  title: "Rapid Microwave Preparation of AlNb<sub>11</sub>O<sub>29</sub> and Ti<sub>2</sub>Nb<sub>10</sub>O<sub>29</sub>\
-    \ Wadsley\u2013Roth Lithium\u2013Ion Anode Compounds from Parent Oxides"
+  title: "Rapid Microwave Preparation of AlNb\n                    <sub>11</sub>\n\
+    \                    O\n                    <sub>29</sub>\n                  \
+    \  and Ti\n                    <sub>2</sub>\n                    Nb\n        \
+    \            <sub>10</sub>\n                    O\n                    <sub>29</sub>\n\
+    \                    Wadsley\u2013Roth Lithium\u2013Ion Anode Compounds from Parent\
+    \ Oxides"
   authors:
   - Amelia R. Reach
   - Arava Zohar
@@ -522,16 +600,6 @@
   orcid: 0000-0003-0142-7252
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.26434/chemrxiv-2022-trrg5-v3
-  title: Particle Size and Pore Size Selection on Ordered Mesoporous Silica
-  authors:
-  - Tianyu Li
-  publisher: American Chemical Society (ACS)
-  date: '2023-02-20'
-  link: https://doi.org/g88jwg
-  orcid: 0000-0003-0142-7252
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1039/d2qm01253g
   title: "High reactivity of mesoporous CeO\n                    <sub>2</sub>\n  \
     \                  to dissociate chemical warfare agent sarin"
@@ -576,16 +644,6 @@
   orcid: 0000-0003-0142-7252
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.26434/chemrxiv-2022-trrg5-v2
-  title: Particle Size and Pore Size Selection on Ordered Mesoporous Silica
-  authors:
-  - Tianyu Li
-  publisher: American Chemical Society (ACS)
-  date: '2022-09-19'
-  link: https://doi.org/g88jwm
-  orcid: 0000-0003-0142-7252
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1016/j.jhazmat.2022.129536
   title: Spectroscopic studies of methyl paraoxon decomposition over mesoporous Ce-doped
     titanias for toxic chemical filtration
@@ -619,8 +677,9 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1021/acs.jpcc.2c04853
-  title: Aliovalent-Doping Effects on the Surface Activity of Mesoporous CeO<sub>2</sub>
-    toward Nerve Agent Simulant DMMP Decomposition
+  title: "Aliovalent-Doping Effects on the Surface Activity of Mesoporous CeO\n  \
+    \                  <sub>2</sub>\n                    toward Nerve Agent Simulant\
+    \ DMMP Decomposition"
   authors:
   - Tianyu Li
   - Lucas Algrim
