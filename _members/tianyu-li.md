@@ -1,7 +1,7 @@
 ---
 name: Tianyu Li
 image: images/self_cartoon.jpg
-role: principal-investigator
+role: pi
 affiliation: Louisiana Tech University
 aliases:
   - T. Li
