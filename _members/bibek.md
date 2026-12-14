@@ -9,4 +9,4 @@ links:
 
 <p style="font-size: 20px; font-weight: bold;">Education</p>
 
-<p>2013-2017: B. SC, IOE Pulchowk Campus, Nepal <p>
+<p> B. SC, IOE Pulchowk Campus, Nepal <p>
