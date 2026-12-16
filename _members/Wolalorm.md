@@ -10,4 +10,4 @@ links:
 <p style="font-size: 20px; font-weight: bold;">Education</p>
 
 
-<p> B. SC, Kwame Nkrumah University of Science and Technology, Ghana<p>
+<p> B. SC, Kwame Nkrumah University of Science and Technology, Ghana <p>
